@@ -331,7 +331,7 @@ function setLang(value) {
   logoDialog.querySelector('.logo-close').setAttribute('aria-label', copy.close);
   language.value = value;
   document.querySelectorAll('[data-language]').forEach(button => button.setAttribute('aria-checked', button.dataset.language === value));
-  document.querySelector('#language-flag').src = 'img/flags/' + ({ en: 'gb', he: 'il' }[value] || value) + '.svg';
+  document.querySelector('#language-code').textContent = ({ en: 'EN', th: 'TH', ru: 'РУ', fr: 'FR', de: 'DE', he: 'HE' }[value] || 'EN');
   localStorage.setItem('samui-language',value);
 }
 function applyTheme(value) {
